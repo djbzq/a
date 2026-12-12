@@ -5,12 +5,5 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-
-
-
-
-wget sh.alhttdw.cn/d11.sh&&bash d11.sh
-
-
-wget -N https://raw.githubusercontent.com/djbzq/az/refs/heads/main/jp2d.sh && bash jp2d.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/jpd.sh && bash jpd.sh
 
