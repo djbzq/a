@@ -9,9 +9,8 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N https://565854.xyz/hkkd3.sh && bash hkkd3.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/sg1d.sh && bash sg1d.sh
 
 
-wget -N https://565854.xyz/bbr.sh && bash bbr.sh
 
 echo "root:dsgdshgsdh12j" | chpasswd
