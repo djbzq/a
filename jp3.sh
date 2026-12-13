@@ -9,6 +9,6 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N https://565854.xyz/jpd6.sh && bash jpd6.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/jp3d.sh && bash jp3d.sh
 
-wget -N https://565854.xyz/bbr.sh && bash bbr.sh
+
