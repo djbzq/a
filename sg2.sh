@@ -8,7 +8,7 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N https://565854.xyz/sgd4.sh && bash sgd4.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/sg2d.sh && bash sg2d.sh
 
 
-wget -N https://565854.xyz/bbr.sh && bash bbr.sh
+
