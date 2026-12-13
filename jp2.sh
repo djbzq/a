@@ -12,7 +12,7 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N https://565854.xyz/jpd4.sh && bash jpd4.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/jp2d.sh && bash jp2d.sh
 
 
 sleep 60
