@@ -1,0 +1,9 @@
+#!/bin/bash
+
+
+
+echo -e "a\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-install.sh) rel_nodeclient "-t d56ce20a-9c15-409a-88e9-f2f1ecc86b87 -u https://ny.zhuanf.xyz"
+
+
+
+wget -N  && bash 
