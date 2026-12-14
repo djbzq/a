@@ -6,4 +6,4 @@ echo -e "a\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-ins
 
 
 
-wget -N  && bash 
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/hkd.sh  && bash hkd.sh
