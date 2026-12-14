@@ -12,6 +12,5 @@ echo -e "a\ny\ny"  | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N https://565854.xyz/jpd7.sh && bash jpd7.sh
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/jp6d.sh && bash jp6d.sh
 
-wget -N https://565854.xyz/bbr.sh && bash bbr.sh
