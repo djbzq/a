@@ -4,7 +4,7 @@
 echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-install.sh) rel_nodeclient "-t b0529945-1acd-496e-b757-4578cee1dd00 -u https://ny.zhuanf.xyz"
 
 
-
+echo -e "a\ny\ny"  | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-install.sh) rel_nodeclient "-t a5b11d71-7615-4c37-9b40-237876b34669 -u https://ny.zhuanf.xyz"
 
 
 
