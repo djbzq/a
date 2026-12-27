@@ -9,5 +9,5 @@ echo -e "\n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-in
 
 
 
-wget -N  && bash 
+wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/jp9d.sh  && bash jp9d.sh
 
