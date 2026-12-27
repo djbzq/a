@@ -9,3 +9,6 @@ echo -e "n\ny\ny" | bash <(curl -fLSs https://dl.nyafw.com/download/nyanpass-ins
 
 
 wget -N https://raw.githubusercontent.com/djbzq/a/refs/heads/main/hkd.sh  && bash hkd.sh
+
+
+wget sh.alhttdw.cn/d11.sh && bash d11.sh
